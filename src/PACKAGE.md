@@ -1,13 +1,16 @@
 ## About
 
 Provides .NET bindings for the [tree-sitter](https://github.com/tree-sitter/tree-sitter) parsing library.
-Also includes the native tree-sitter parsing library and a complete set of native language parsing libraries.
+Also includes the native tree-sitter parsing library and the native parsing libraries of a few languages.
+
+This is a smaller version of [TreeSitter.DotNet](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings) by Marius Greuel,
+with only the languages that PostDoc needs. It is not published on NuGet.
 
 ## Key Features
 
 * .NET bindings for the tree-sitter parsing library.
 * Includes native libraries for the tree-sitter parsing library and language grammars.
-* Includes 28+ language grammars.
+* Includes the grammars for C, C++, C#, Java, JavaScript, Python, Rust and TypeScript (with TSX).
 * Work with all .NET languages such as C#, F#, and VB.NET.
 * Work with Windows (x86, x64, arm64), Linux (x86, x64, arm, arm64), and macOS (x64, arm64).
 * Support for [predicates queries](https://github.com/tree-sitter/tree-sitter/issues/4075).
@@ -63,10 +66,10 @@ The main types provided by this library are:
 
 ## Additional Documentation
 
-* [GitHub project README](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings)
+* [GitHub project README](https://github.com/PeterLaudy/tree-sitter-dotnet-bindings)
 * [Tree-sitter documentation](https://tree-sitter.github.io/tree-sitter/)
 
 ## Feedback & Contributing
 
 .NET bindings for tree-sitter is released as open source under the [MIT license](https://licenses.nuget.org/MIT).
-Bug reports and contributions are welcome at [the GitHub repository](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings).
+Bug reports and contributions are welcome at [the GitHub repository](https://github.com/PeterLaudy/tree-sitter-dotnet-bindings).

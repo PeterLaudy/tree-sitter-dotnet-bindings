@@ -124,6 +124,4 @@ jobs:
       - name: Release
         uses: softprops/action-gh-release@v3
         with:
-          files: TreeSitter.DotNet.*.nupkg
-      - name: Publish
-        run: dotnet nuget push TreeSitter.DotNet.*.nupkg --api-key ${{ secrets.NUGET_APIKEY }} --source https://api.nuget.org/v3/index.json
+          files: PostDoc.TreeSitter.*.nupkg

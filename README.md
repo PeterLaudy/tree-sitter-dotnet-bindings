@@ -1,13 +1,16 @@
 # .NET bindings for tree-sitter parsing library
 
 Provides .NET bindings for the [tree-sitter](https://github.com/tree-sitter/tree-sitter) parsing library.
-Also includes the native tree-sitter parsing library and a complete set of native language parsing libraries.
+Also includes the native tree-sitter parsing library and the native parsing libraries of a few languages.
+
+This is a smaller version of [TreeSitter.DotNet](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings) by Marius Greuel,
+with only the languages that PostDoc needs. It is not published on NuGet.
 
 ## Key Features
 
 * .NET bindings for the tree-sitter parsing library.
 * Includes native libraries for the tree-sitter parsing library and language grammars.
-* Includes 28+ language grammars.
+* Includes the grammars for C, C++, C#, Java, JavaScript, Python, Rust and TypeScript (with TSX).
 * Work with all .NET languages such as C#, F#, and VB.NET.
 * Work with Windows (x86, x64, arm64), Linux (x86, x64, arm, arm64), and macOS (x64, arm64).
 * Support for [predicates queries](https://github.com/tree-sitter/tree-sitter/issues/4075).
@@ -52,9 +55,10 @@ Found function: two
 
 ## Installation
 
-To install the .NET bindings for tree-sitter, add the NuGet package [TreeSitter.DotNet](https://www.nuget.org/packages/TreeSitter.DotNet) to your .NET project.
+To install the .NET bindings for tree-sitter, download the NuGet package `PostDoc.TreeSitter`
+from the [releases](https://github.com/PeterLaudy/tree-sitter-dotnet-bindings/releases), and add the folder it is in as a package source of your .NET project.
 
-The NuGet package **TreeSitter.DotNet** consists of three components:
+The NuGet package **PostDoc.TreeSitter** consists of three components:
 
 1. The tree-sitter .NET bindings (TreeSitter.dll)
 1. The native tree-sitter parsing library (tree-sitter.[dll/so])
@@ -79,35 +83,14 @@ The NuGet package included pre-built native libraries for the following runtime 
 and the following projects:
 
 - [Tree-sitter parsing library](https://github.com/tree-sitter/tree-sitter)
-- [Agda grammar](https://github.com/tree-sitter/tree-sitter-agda)
-- [Bash grammar](https://github.com/tree-sitter/tree-sitter-bash)
 - [C grammar](https://github.com/tree-sitter/tree-sitter-c)
 - [C++ grammar](https://github.com/tree-sitter/tree-sitter-cpp)
 - [C# grammar](https://github.com/tree-sitter/tree-sitter-c-sharp)
-- [CSS grammar](https://github.com/tree-sitter/tree-sitter-css)
-- [Embedded template languages like ERB, EJS grammar](https://github.com/tree-sitter/tree-sitter-embedded-template)
-- [Go grammar](https://github.com/tree-sitter/tree-sitter-go)
-- [Haskell grammar](https://github.com/tree-sitter/tree-sitter-haskell)
-- [HTML grammar](https://github.com/tree-sitter/tree-sitter-html)
 - [Java grammar](https://github.com/tree-sitter/tree-sitter-java)
 - [JavaScript grammar](https://github.com/tree-sitter/tree-sitter-javascript)
-- [JSDoc grammar](https://github.com/tree-sitter/tree-sitter-jsdoc)
-- [JSON grammar](https://github.com/tree-sitter/tree-sitter-json)
-- [Julia grammar](https://github.com/tree-sitter/tree-sitter-julia)
-- [OCaml grammar](https://github.com/tree-sitter/tree-sitter-ocaml)
-- [PHP grammar](https://github.com/tree-sitter/tree-sitter-php)
 - [Python grammar](https://github.com/tree-sitter/tree-sitter-python)
-- [CodeQL grammar](https://github.com/tree-sitter/tree-sitter-ql)
 - [Rust grammar](https://github.com/tree-sitter/tree-sitter-rust)
-- [Razor grammar](https://github.com/tree-sitter/tree-sitter-razor)
-- [Ruby grammar](https://github.com/tree-sitter/tree-sitter-ruby)
-- [Rust grammar](https://github.com/tree-sitter/tree-sitter-rust)
-- [Scala grammar](https://github.com/tree-sitter/tree-sitter-scala)
-- [Swift grammar](https://github.com/tree-sitter/tree-sitter-swift)
-- [TOML grammar](https://github.com/tree-sitter/tree-sitter-toml)
-- [Tree-sitter query grammar](https://github.com/tree-sitter/tree-sitter-tsq)
 - [TypeScript grammar](https://github.com/tree-sitter/tree-sitter-typescript)
-- [SystemVerilog grammar](https://github.com/tree-sitter/tree-sitter-verilog)
 
 ### Using your own language grammars
 
@@ -179,10 +162,10 @@ and automatically copied to your .NET `bin` folder when you build `TreeSitter.cs
 
 ## Additional Documentation
 
-* [GitHub project README](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings)
+* [GitHub project README](https://github.com/PeterLaudy/tree-sitter-dotnet-bindings)
 * [Tree-sitter documentation](https://tree-sitter.github.io/tree-sitter/)
 
 ## Feedback & Contributing
 
 .NET bindings for tree-sitter is released as open source under the [MIT license](https://licenses.nuget.org/MIT).
-Bug reports and contributions are welcome at [the GitHub repository](https://github.com/mariusgreuel/tree-sitter-dotnet-bindings).
+Bug reports and contributions are welcome at [the GitHub repository](https://github.com/PeterLaudy/tree-sitter-dotnet-bindings).
