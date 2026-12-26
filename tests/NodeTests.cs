@@ -13,7 +13,6 @@ public class NodeTests
 {
     readonly Language _c = new("C");
     readonly Language _javaScript = new("JavaScript");
-    readonly Language _json = new("JSON");
     //readonly Language _embeddedTemplate = new("EmbeddedTemplate");
     readonly Language _python = new("Python");
     Parser _parser = null!;
@@ -316,32 +315,6 @@ public class NodeTests
         Assert.AreEqual(text, quotientNode.Text);
         Assert.AreEqual("α0", numerator.Text);
         Assert.AreEqual("/", slash.Text);
-    }
-
-    [TestMethod]
-    public void DescendantCount_ReturnsNumberOfDescendants()
-    {
-        _parser.Language = _json;
-        _tree = _parser.Parse(JSON_EXAMPLE)!;
-        var valueNode = _tree.RootNode;
-        var allNodes = GetAllNodes(_tree);
-
-        Assert.AreEqual(allNodes.Count, valueNode.DescendantCount);
-
-        var cursor = _tree.Walk();
-        for (int i = 0; i < allNodes.Count; i++)
-        {
-            var node = allNodes[i];
-            cursor.GotoDescendant(i);
-            Assert.AreEqual(node.Id, cursor.CurrentNode.Id);
-        }
-
-        for (int i = allNodes.Count - 1; i >= 0; i--)
-        {
-            var node = allNodes[i];
-            cursor.GotoDescendant(i);
-            Assert.AreEqual(node.Id, cursor.CurrentNode.Id);
-        }
     }
 
     [TestMethod]

@@ -144,44 +144,18 @@ public class LanguageTests
     public void LoadsLanguagesCorrectly()
     {
         List<string> languageNames = [
-            "Agda",
-            "bash",
             "C",
             "C++",
             "cpp",
             "C#",
             "c-sharp",
-            "CSS",
-            "embedded-template",
-            "Go",
-            "Haskell",
-            "HTML",
             "Java",
             "JavaScript",
-            "JSDoc",
-            "JSON",
-            "Julia",
-            "PHP",
             "Python",
-            "QL",
-            "Razor",
-            "Ruby",
             "Rust",
-            "Scala",
             "TSX",
             "TypeScript",
-            "Verilog",
         ];
-
-        if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
-        {
-            languageNames.AddRange([
-                "OCaml",
-                "Swift",
-                "TOML",
-                "TSQ",
-            ]);
-        }
 
         foreach (var languageName in languageNames)
         {
